@@ -1,0 +1,361 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+
+}
+
+body {
+    color: #030305;
+    background-color: #FFFFFF;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1920px;
+    margin: 0 auto;
+    padding-left: 100px;
+    padding-right: 100px;
+    
+}
+
+.header {
+    width: 100%;
+    background-color: #FFFFFF;
+}
+
+.header-container {
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 25px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90px;
+    position: relative;
+}
+
+.logo {
+    position: absolute;
+    left: 100px;
+}
+
+.logo img {
+    width: 113px;
+    height: 39px;
+}
+
+.menu {
+    display: flex;
+    gap: 115px;
+    align-items: center;
+}
+
+.menu-item {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.17;
+    color: #030305;
+    text-decoration: none;
+}
+
+.menu-item:hover {
+    text-decoration: underline;
+}
+
+.header-line {
+    width: 100%;
+    height: 1px;
+    background-color: #E5E5E5;
+}
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 794px;
+    margin-top: 0;
+    overflow: hidden;
+}
+
+.hero-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 705px;
+    background-image: url('images/background-hero-7ef149.png');
+    background-size: contain;
+    background-position: center top;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    position: relative;
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 60px 100px 0;
+    z-index: 1;
+}
+
+.hero-title {
+    font-size: 80px;
+    font-weight: 700;
+    line-height: 1.1;
+    color: #030305;
+    width: 855px;
+    margin-bottom: 30px;
+}
+
+.hero-description {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: #030305;
+    width: 502px;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    background-color: #030305;
+    border: none;
+    padding: 20px;
+    width: 334px;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.hero-button:hover {
+    opacity: 0.8;
+}
+
+.car-gallery {
+    width: 100%;
+    padding: 80px 0;
+    background-color: #FFFFFF;
+}
+
+.section-title {
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 1.17;
+    color: #030305;
+    margin-bottom: 60px;
+}
+
+.cars-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 384px);
+    gap: 30px 24px;
+    justify-content: center;
+}
+
+.car-card {
+    width: 384px;
+    background-color: #FFFFFF;
+}
+
+.car-image {
+    width: 384px;
+    height: 261px;
+    overflow: hidden;
+    margin-bottom: 0;
+}
+
+.car-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.car-name {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    text-align: center;
+    color: #030305;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.car-specs {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 12px;
+    margin-bottom: 25px;
+}
+
+.spec-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 110px;
+}
+
+.spec-icon {
+    width: 34px;
+    height: 34px;
+    margin-bottom: 11px;
+}
+
+.spec-text {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.3;
+    letter-spacing: 0.02em;
+    text-align: center;
+    color: #030305;
+}
+
+.car-button {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    background-color: #030305;
+    border: none;
+    padding: 15px 30px;
+    width: 100%;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.car-button:hover {
+    opacity: 0.8;
+}
+
+.contact-section {
+    width: 100%;
+    padding: 80px 0 40px;
+    background-color: #FFFFFF;
+}
+
+.contact-content {
+    display: flex;
+    gap: 57px;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+}
+
+.contact-form-wrapper {
+    width: 344px;
+    flex-shrink: 0;
+}
+
+.contact-form-wrapper .section-title {
+    white-space: nowrap;
+    margin-bottom: 15px;
+}
+
+.contact-description {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: #5D5D5F;
+    margin-bottom: 40px;
+    width: 100%;
+    max-width: 645px;
+    margin-top: 15px;
+    white-space: nowrap;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-input {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: #5D5D5F;
+    background-color: #FFFFFF;
+    border: 1px solid #5D5D5F;
+    padding: 22px 18px;
+    width: 344px;
+}
+
+.form-input::placeholder {
+    color: #5D5D5F;
+}
+
+.form-button {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    background-color: #030305;
+    border: none;
+    padding: 20px;
+    width: 344px;
+    cursor: pointer;
+    transition: opacity 0.3s;
+    margin-top: 0;
+}
+
+.form-button:hover {
+    opacity: 0.8;
+}
+
+.contact-image {
+    width: 100%;
+    max-width: 850px;
+    height: 450px;
+    overflow: hidden;
+    margin-top: 150px;
+    flex-shrink: 0;
+    align-self: flex-start;
+}
+
+.contact-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.footer {
+    width: 100%;
+    background-color: #FFFFFF;
+}
+
+.footer-line {
+    width: 100%;
+    height: 1px;
+    background-color: #E5E5E5;
+}
+
+.footer-container {
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 26px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+}
+
+.footer-logo img {
+    width: 113px;
+    height: 39px;
+}
+
+.footer-text {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.17;
+    color: #030305;
+    text-align: right;
+}
